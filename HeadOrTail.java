@@ -23,6 +23,9 @@ public class HeadOrTail {
             }
         }
         System.out.println("Heads: " + headCount + ", Tails: " + tailCount);
-        
+        if (headCount > tailCount) {
+            System.out.println(name + " won");
+        }
+        else System.out.println(name + " lost");
     }
 }
